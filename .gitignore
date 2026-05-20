@@ -1,0 +1,48 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+config.php
+config/*.php
+includes/db.php
+PROJECT_ANALYSIS.md
+# Database dumps and seed data with credentials or personal data
+database/*.sql
+*.sql
+*.dump
+*.bak
+*.backup
+
+# Logs and runtime files
+*.log
+logs/
+tmp/
+temp/
+cache/
+sessions/
+
+# User uploaded/generated files
+uploads/
+storage/
+public/uploads/
+assets/uploads/
+
+# Dependency and build artifacts
+vendor/
+node_modules/
+dist/
+build/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Archives and local exports
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
